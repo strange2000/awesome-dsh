@@ -27,7 +27,7 @@
     <rect x="210" y="212" width="128" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="274" y="235" fill="#3fb950" text-anchor="middle">10 checks</text>
     <rect x="350" y="212" width="122" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
-    <text x="411" y="235" fill="#d29922" text-anchor="middle">21 issues</text>
+    <text x="411" y="235" fill="#d29922" text-anchor="middle">22 issues</text>
     <rect x="484" y="212" width="128" height="36" rx="18" fill="#161b22" stroke="#30363d"/>
     <text x="548" y="235" fill="#8b949e" text-anchor="middle">EN / 中文</text>
   </g>
